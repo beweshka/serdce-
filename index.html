@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <title>Сердце с днём рождения</title>
-<meta name="claude:search" content="Анимированная открытка: надписи «с днём рождения» и «я тебя люблю» слетаются в большое бьющееся сердце. Тап по экрану запускает анимацию заново.">
+<meta name="claude:search" content="Анимированная открытка: милые слова ко дню рождения слетаются в большое бьющееся сердце. Тап по экрану запускает анимацию заново.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <style>
 html,body{margin:0;height:100%;background:#000;overflow:hidden}
@@ -11,9 +11,9 @@ canvas{display:block;width:100%;height:100%;touch-action:manipulation;cursor:poi
 </style>
 </head>
 <body>
-<canvas id="c" role="img" aria-label="Сердце из слов «с днём рождения» и «я тебя люблю»"></canvas>
+<canvas id="c" role="img" aria-label="Сердце из милых слов с днём рождения"></canvas>
 <script>
-const PHRASE = "с днём рождения ♥ я тебя люблю ♥ ";
+const PHRASE = "с днём рождения ♥ люблю тебя ♥ ты самая лучшая ♥ моя родная ♥ моё счастье ♥ ты моё солнышко ♥ обожаю тебя ♥ моя красивая ♥ ты мой мир ♥ моя нежная ♥ скучаю по тебе ♥ моя любимая ♥ ";
 const cv = document.getElementById('c'), g = cv.getContext('2d');
 const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
 let W, H, dpr, S, parts = [], cx, cy, hr, start = performance.now();
